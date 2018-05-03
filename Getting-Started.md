@@ -28,8 +28,8 @@ Then you have to [configure](https://github.com/flyx2888/CoiniumServ/wiki/Config
 
 If you like you can get the sources of the project and compile yourself.
 
-  * [Windows](https://github.com/flyx2888/CoiniumServ/wiki/Getting-Started:-Windows)
-  * [Linux](https://github.com/flyx2888/CoiniumServ/wiki/Getting-Started:-Linux)
-  * [MacOS](https://github.com/flyx2888/CoiniumServ/wiki/Getting-Started:-MacOS)
+  * [Windows](https://github.com/flyx2888/CoiniumServ/wiki/Getting-Started-Windows)
+  * [Linux](https://github.com/flyx2888/CoiniumServ/wiki/Getting-Started-Linux)
+  * [MacOS](https://github.com/flyx2888/CoiniumServ/wiki/Getting-Started-MacOS)
 
 Then you have to [configure](https://github.com/flyx2888/CoiniumServ/wiki/Configuration) the server to get it working. 
