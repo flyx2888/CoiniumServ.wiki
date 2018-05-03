@@ -19,7 +19,7 @@ If you don't want this to be the top-level configuration for git, just remove th
 See [here](http://help.github.com/fork-a-repo) for help. Once you've made a fork, add a remote repository pointing to the primary upstream repository with:
 
 ```
-git remote add upstream git://github.com/CoiniumServ/CoiniumServ.git
+git remote add upstream git://github.com/flyx2888/CoiniumServ.git
 ```
 
 Then you can continually use `git pull upstream master` to keep in-sync with the changes made upstream.
