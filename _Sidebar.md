@@ -3,7 +3,6 @@
 * [Configuration](/flyx2888/CoiniumServ/wiki/Configuration)
 * [FAQ](/flyx2888/CoiniumServ/wiki/FAQ)
 * [Donation](/flyx2888/CoiniumServ/wiki/Donation)
-* [How to ask questions and report bugs?](/flyx2888/CoiniumServ/wiki/How-to-ask-questions-and-report-bugs%3F)
 
 #### Misc
 * [Master Plan](/flyx2888/CoiniumServ/wiki/Master-Plan)
